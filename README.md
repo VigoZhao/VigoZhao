@@ -44,7 +44,7 @@
 ## What I do
 
 - **Design × engineering.** Building the tooling that makes AI image generation behave like a design system instead of a slot machine.
-- **Qwen Ambassador.** Testing and documenting open models for real production visuals.
+- **Qwen Ambassador · Hailuo (MiniMax) Creative Partner.** Testing and documenting new models on real production visuals, from stills to video.
 - **E-commerce visuals at ~60% lower cost.** Structured prompt pipelines for product and campaign imagery.
 - **Portable agent skills.** [zine-deck-maker](https://github.com/VigoZhao/zine-deck-maker) turns any topic into a K-pop apocalypse ransom-zine PDF deck.
 
@@ -57,5 +57,5 @@
 <br>
 
 <p align="center">
-  <sub>Made with crayons, JSON and too many reference images.</sub>
+  <sub>Business: <a href="mailto:hi@vigocreativeai.com">hi@vigocreativeai.com</a> · Made with crayons, JSON and too many reference images.</sub>
 </p>
