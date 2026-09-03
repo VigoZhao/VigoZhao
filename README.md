@@ -21,23 +21,21 @@
 
 <p align="center">Click any tile to open its <code>style.json</code>. Drop it into Nano Banana Pro, GPT Image, Midjourney or any LLM image workflow.</p>
 
-<table align="center">
-  <tr>
-    <td width="33%"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/k-pop-apocalypse-ransom-zine-style"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/k-pop-apocalypse-ransom-zine-style-16x9.jpg" alt="K-pop Apocalypse Ransom Zine" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/fantasy-scribble-mascot-poster-style"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/fantasy-scribble-mascot-poster-style-16x9.jpg" alt="Fantasy Scribble Mascot Poster" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/cobalt-pop-cutout-editorial"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/cobalt-pop-cutout-editorial-16x9.jpg" alt="Cobalt Pop Cutout Editorial" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/retro-pop-sticker-cutout"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/retro-pop-sticker-cutout-16x9.jpg" alt="Retro Pop Sticker Cutout" width="100%"></a></td>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/motorsport-technical-editorial"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/motorsport-technical-editorial-16x9.jpg" alt="Motorsport Technical Editorial" width="100%"></a></td>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/split-ink-monumental-editorial"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/split-ink-monumental-editorial-16x9.jpg" alt="Split Ink Monumental Editorial" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/subway-doodle-photo-hybrid-style"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/subway-doodle-photo-hybrid-style-16x9.jpg" alt="Subway Doodle Photo Hybrid" width="100%"></a></td>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/gothic-cat-doodle-photo-collage-style"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/gothic-cat-doodle-photo-collage-style-16x9.jpg" alt="Gothic Cat Doodle Photo Collage" width="100%"></a></td>
-    <td><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/blue-lime-kinetic-comic-type-poster-style"><img src="https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/assets/thumbs/blue-lime-kinetic-comic-type-poster-style-16x9.jpg" alt="Blue Lime Kinetic Comic Type Poster" width="100%"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/k-pop-apocalypse-ransom-zine-style"><img src="assets/gallery/k-pop-apocalypse-ransom-zine-style.jpg" alt="K-pop Apocalypse Ransom Zine" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/fantasy-scribble-mascot-poster-style"><img src="assets/gallery/fantasy-scribble-mascot-poster-style.jpg" alt="Fantasy Scribble Mascot Poster" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/scarlet-megatype-action-collage-style"><img src="assets/gallery/scarlet-megatype-action-collage-style.jpg" alt="Scarlet Megatype Action Collage" width="32%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/split-ink-monumental-editorial"><img src="assets/gallery/split-ink-monumental-editorial.jpg" alt="Split Ink Monumental Editorial" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/retro-pop-sticker-cutout"><img src="assets/gallery/retro-pop-sticker-cutout.jpg" alt="Retro Pop Sticker Cutout" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/electric-blue-cutout-manga-poster-style"><img src="assets/gallery/electric-blue-cutout-manga-poster-style.jpg" alt="Electric Blue Cutout Manga Poster" width="32%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/subway-doodle-photo-hybrid-style"><img src="assets/gallery/subway-doodle-photo-hybrid-style.jpg" alt="Subway Doodle Photo Hybrid" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/gothic-cat-doodle-photo-collage-style"><img src="assets/gallery/gothic-cat-doodle-photo-collage-style.jpg" alt="Gothic Cat Doodle Photo Collage" width="32%"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/blue-lime-kinetic-comic-type-poster-style"><img src="assets/gallery/blue-lime-kinetic-comic-type-poster-style.jpg" alt="Blue Lime Kinetic Comic Type Poster" width="32%"></a>
+</p>
 
 <p align="center"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook#all-styles">See all 126 styles →</a></p>
 
