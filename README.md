@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VigoZhao/AI-Visual-Prompt-Cookbook?style=for-the-badge&label=stars&color=F2EBE0&labelColor=111111&logo=github"></a>
   &nbsp;
-  <a href="https://vigozhao.github.io/AI-Visual-Prompt-Cookbook/site/"><img alt="Gallery" src="https://img.shields.io/badge/Online_Gallery-browse-FD4317?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://prompts.vigocreativeai.com/site/"><img alt="Gallery" src="https://img.shields.io/badge/Online_Gallery-browse-FD4317?style=for-the-badge&labelColor=111111"></a>
   &nbsp;
   <a href="https://x.com/VigoCreativeAI"><img alt="X" src="https://img.shields.io/badge/X-@VigoCreativeAI-034BC5?style=for-the-badge&labelColor=111111"></a>
 </p>
