@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"><img alt="Cookbook" src="https://img.shields.io/badge/AI_Visual_Prompt_Cookbook-150%2B_styles-034BC5?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"><img alt="Cookbook" src="https://img.shields.io/badge/AI_Visual_Prompt_Cookbook-340%2B_styles-034BC5?style=for-the-badge&labelColor=111111"></a>
   &nbsp;
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VigoZhao/AI-Visual-Prompt-Cookbook?style=for-the-badge&label=stars&color=F2EBE0&labelColor=111111&logo=github"></a>
   &nbsp;
@@ -21,7 +21,7 @@
 
 ## Style packs, straight from the Cookbook
 
-<p align="center">Click any tile to open its <code>style.json</code>. Drop it into Nano Banana Pro, GPT Image, Midjourney or any LLM image workflow.</p>
+<p align="center">Click any tile to open its <code>style.json</code>. Drop it into Nano Banana Pro, GPT Image 2, Midjourney or any LLM image workflow.</p>
 
 <p align="center">
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/acid-jolt-photo-collage"><img src="assets/gallery/acid-jolt-photo-collage.jpg" alt="Acid Jolt Photo Collage" width="32%"></a>
@@ -39,7 +39,7 @@
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/monumental-editorial-set-02"><img src="assets/gallery/monumental-editorial-set-02.jpg" alt="Monumental Editorial" width="32%"></a>
 </p>
 
-<p align="center"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook#all-styles">See all 150+ styles →</a></p>
+<p align="center"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook#all-styles">See all 340+ styles →</a></p>
 
 <br>
 
