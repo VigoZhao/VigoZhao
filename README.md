@@ -3,16 +3,19 @@
 </p>
 
 <p align="center">
+  <strong>Design Engineer × AI.</strong><br>
   <strong>I reverse-engineer the craft behind AI visuals.</strong><br>
   Reference image → structured <code>style.json</code> → repeatable output. Same JSON, same look, every time.
 </p>
 
 <p align="center">
-  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"><img alt="Cookbook" src="https://img.shields.io/badge/AI_Visual_Prompt_Cookbook-340%2B_styles-034BC5?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"><img alt="Cookbook" src="https://img.shields.io/badge/AI_Visual_Prompt_Cookbook-359_styles-034BC5?style=for-the-badge&labelColor=111111"></a>
   &nbsp;
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/VigoZhao/AI-Visual-Prompt-Cookbook?style=for-the-badge&label=stars&color=F2EBE0&labelColor=111111&logo=github"></a>
   &nbsp;
   <a href="https://prompts.vigocreativeai.com/site/"><img alt="Gallery" src="https://img.shields.io/badge/Online_Gallery-browse-FD4317?style=for-the-badge&labelColor=111111"></a>
+  &nbsp;
+  <a href="https://visualos.vigocreativeai.com/"><img alt="Paper Arcade" src="https://img.shields.io/badge/Paper_Arcade-play-FD4317?style=for-the-badge&labelColor=111111"></a>
   &nbsp;
   <a href="https://x.com/VigoCreativeAI"><img alt="X" src="https://img.shields.io/badge/X-@VigoCreativeAI-034BC5?style=for-the-badge&labelColor=111111"></a>
 </p>
@@ -39,7 +42,7 @@
   <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/monumental-editorial-set-02"><img src="assets/gallery/monumental-editorial-set-02.jpg" alt="Monumental Editorial" width="32%"></a>
 </p>
 
-<p align="center"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook#all-styles">See all 340+ styles →</a></p>
+<p align="center"><a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook#all-styles">See all 359 styles →</a></p>
 
 <br>
 
@@ -48,11 +51,12 @@
 - **Design × engineering.** Building the tooling that makes AI image generation behave like a design system instead of a slot machine.
 - **Qwen Ambassador · Hailuo (MiniMax) Creative Partner.** Testing and documenting new models on real production visuals, from stills to video.
 - **E-commerce visuals at ~60% lower cost.** Structured prompt pipelines for product and campaign imagery.
+- **Playable websites.** [Paper Arcade](https://visualos.vigocreativeai.com/) turns every Cookbook style into an arcade machine you can play, and [The Daydream Archivist](https://daydream.vigocreativeai.com) is an interactive character playground.
 - **Portable agent skills.** [zine-deck-maker](https://github.com/VigoZhao/zine-deck-maker) turns any topic into a K-pop apocalypse ransom-zine PDF deck.
 
 ## Now
 
-- Shipping new style packs to the Cookbook daily.
+- Adding new style packs to the Cookbook. Star it to follow new drops.
 - Turning the reverse-engineering process itself into reusable skills for Claude Code and Codex.
 - Posting the craft behind each visual on <a href="https://x.com/VigoCreativeAI">X</a>.
 
