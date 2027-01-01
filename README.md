@@ -49,7 +49,7 @@
 ## What I do
 
 - **Design × engineering.** Building the tooling that makes AI image generation behave like a design system instead of a slot machine.
-- **Qwen Ambassador · Hailuo (MiniMax) Creative Partner.** Testing and documenting new models on real production visuals, from stills to video.
+- **Hailuo (MiniMax) Creative Partner · ElevenLabs Ambassador.** Testing and documenting new models on real production visuals, from stills to video.
 - **E-commerce visuals at ~60% lower cost.** Structured prompt pipelines for product and campaign imagery.
 - **Playable websites.** [Paper Arcade](https://visualos.vigocreativeai.com/) turns every Cookbook style into an arcade machine you can play, and [The Daydream Archivist](https://daydream.vigocreativeai.com) is an interactive character playground.
 - **Portable agent skills.** [zine-deck-maker](https://github.com/VigoZhao/zine-deck-maker) turns any topic into a K-pop apocalypse ransom-zine PDF deck.
